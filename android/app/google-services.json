@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "87737982590",
+    "project_id": "dapertmentassestmanagment",
+    "storage_bucket": "dapertmentassestmanagment.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:87737982590:android:0cae450ea7bdacbb06822f",
+        "android_client_info": {
+          "package_name": "com.example.department_asset_managment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCB54rqRr6Tmi5zo4BZjcCvxvxYKM3H7co"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
